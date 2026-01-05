@@ -1,0 +1,28 @@
+body {
+  background-color: #f4e4d3;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.custom-title {
+  font-family: 'Cursive', sans-serif;
+  font-weight: bold;
+  color: #333;
+  text-shadow: 2px 2px #f4c26d;
+}
+
+.form-label i {
+  margin-right: 5px;
+}
+
+hr {
+  border-top: 2px dotted #333;
+}
+
+.section-title {
+  color: #3c763d;
+  font-weight: bold;
+}
+
+table {
+  background-color: #fff;
+}

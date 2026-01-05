@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Assignment 9 </title>
+  <link rel="stylesheet" href="css/all.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+
+
+  <div class="container py-5">
+    <h1 class="text-center mb-3 custom-title">Bookmarker</h1>
+
+    <hr />
+
+    <p class="text-center section-title fs-5">
+      <i class="fa-solid fa-bookmark text-success"></i>
+      Bookmark your favorite sites
+      <i class="fa-solid fa-bookmark text-warning"></i>
+    </p>
+
+    <!-- Site Name -->
+    <div class="mb-4">
+      <label for="siteName" class="form-label fw-bold">
+        <i class="fa-solid fa-floppy-disk text-dark"></i> Site Name
+      </label>
+      <input type="text" id="siteName" class="form-control border-warning" placeholder="Bookmark Name">
+    </div>
+
+    <!-- Site URL -->
+    <div class="mb-4">
+      <label for="siteURL" class="form-label fw-bold">
+        <i class="fa-solid fa-link text-dark"></i> Site URL
+      </label>
+      <input type="url" id="siteURL" class="form-control" placeholder="Website URL">
+    </div>
+
+    <!-- Submit Button -->
+    <div class="text-center mb-4">
+      <button class="btn btn-warning text-white px-5 fw-bold">
+        Submit
+      </button>
+    </div>
+
+    <hr />
+
+    <!-- Bookmarks Table -->
+    <table class="table table-bordered text-center">
+      <thead class="table-light">
+        <tr>
+          <th>Index</th>
+          <th>Website Name</th>
+          <th>Visit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody id="bookmarkList">
+        <!-- Bookmarks will appear here -->
+      </tbody>
+    </table>
+  </div>
+
+
+
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
